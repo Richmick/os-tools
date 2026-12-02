@@ -106,8 +106,6 @@ export namespace winapi
 		using ::GetPriorityClass;
 		using ::SetPriorityClass;
 		using ::GetExitCodeProcess;
-		using ::GetModuleFileNameA;
-		using ::GetModuleFileNameW;
 		using ::GetEnvironmentVariableA;
 		using ::GetEnvironmentVariableW;
 		using ::SetEnvironmentVariableA;
@@ -131,6 +129,18 @@ export namespace winapi
 		using ::SetThreadIdealProcessorEx;
 		using ::GetThreadIdealProcessorEx;
 		using ::GetExitCodeThread;
+
+		// Dll
+		using ::LoadLibraryA;
+		using ::LoadLibraryW;
+		using ::LoadLibraryExA;
+		using ::LoadLibraryExW;
+		using ::FreeLibrary;
+		using ::GetProcAddress;
+		using ::GetModuleFileNameA;
+		using ::GetModuleFileNameW;
+		using ::GetModuleHandleExA;
+		using ::GetModuleHandleExW;
 
 		// Semaphore
 		using ::CreateSemaphoreA;

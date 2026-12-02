@@ -59,7 +59,7 @@ export namespace os
 	{
 		using __OS_NAMESPACE::this_process::native_handle;
 		using __OS_NAMESPACE::this_process::get_id;
-		using __OS_NAMESPACE::this_process::get_user_id;
+		//using __OS_NAMESPACE::this_process::get_user_id;
 		using __OS_NAMESPACE::this_process::executable;
 		using __OS_NAMESPACE::this_process::get_env;
 		using __OS_NAMESPACE::this_process::set_env;

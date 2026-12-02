@@ -7,6 +7,7 @@ export import :mapping;
 // Exec
 export import :thread;
 export import :process;
+export import :dll;
 
 // Sync
 export import :semaphore;
